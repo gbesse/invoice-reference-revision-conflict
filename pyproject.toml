@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-reference-revision-conflict"
+version = "0.1.0a1"
+description = "FR: Détecter plusieurs montants pour la même révision de référence | EN: Find multiple amounts for a single reference revision | ES: Detectar varios importes para una misma revisión de referencia"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+invoice-reference-revision-conflict = "invoice_reference_revision_conflict.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["invoice_reference_revision_conflict*"]

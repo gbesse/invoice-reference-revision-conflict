@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Détecter plusieurs montants pour la même révision de référence', 'en': 'Find multiple amounts for a single reference revision', 'es': 'Detectar varios importes para una misma revisión de referencia'}

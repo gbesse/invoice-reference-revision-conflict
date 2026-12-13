@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "id": "x",
+      "revision": 1,
+      "currency": "EUR",
+      "minor_units": 1
+    },
+    {
+      "id": "x",
+      "revision": 1,
+      "currency": "EUR",
+      "minor_units": 2
+    }
+  ]
+}
